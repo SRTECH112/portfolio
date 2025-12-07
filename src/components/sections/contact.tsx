@@ -67,7 +67,7 @@ export function ContactSection() {
                 <Input
                   name="email"
                   type="email"
-                  placeholder="you@example.com"
+                  placeholder="marvinvillaluz112@gmail.com"
                   required
                   autoComplete="email"
                 />
